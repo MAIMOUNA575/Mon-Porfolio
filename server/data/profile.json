@@ -1,0 +1,27 @@
+{
+  "name": "Maïmouna Coulibaly",
+  "role": "Développeuse web JavaScript et TypeScript",
+  "intro": "Étudiante en Licence 3 d’informatique, je conçois des applications web complètes, de l’interface jusqu’à la base de données. Je recherche un stage en développement d’applications.",
+  "about": [
+    "Je suis passionnée par les nouvelles technologies et le développement web.",
+    "J’aime comprendre comment une application fonctionne de bout en bout, puis la construire. Je ne cherche pas seulement un stage pour valider ma formation : je veux confronter mes connaissances à la réalité du métier, progresser et participer à la création de solutions utiles."
+  ],
+  "facts": [
+    { "label": "Formation", "value": "Licence 3, développement d’applications e-services, Université Virtuelle de Côte d’Ivoire. Formation suivie aussi à NAN Digital Académie." },
+    { "label": "Localisation", "value": "Abidjan, Côte d’Ivoire" },
+    { "label": "Langues", "value": "Français, anglais" },
+    { "label": "Recherche", "value": "Stage en développement d’applications" }
+  ],
+  "skills": [
+    { "group": "Langages", "items": "JavaScript, TypeScript, HTML, CSS, Python" },
+    { "group": "Front-end", "items": "React, Tailwind CSS, maquettes avec Figma" },
+    { "group": "Back-end", "items": "Node.js, Express, NestJS, Prisma, conception d’API REST" },
+    { "group": "Bases de données", "items": "PostgreSQL, SQLite" },
+    { "group": "Outils et déploiement", "items": "Git, GitHub, GitHub Actions, Docker, Linux, Nginx, Postman, Bruno, VS Code" }
+  ],
+  "contact": {
+    "email": "coulmouna001@gmail.com",
+    "phones": ["0101475786", "0565105565"],
+    "github": "https://github.com/MAIMOUNA575"
+  }
+}

@@ -1,0 +1,7 @@
+[
+  { "title": "Gestion de tâches", "description": "Projet complet de gestion de tâches, construit autour d’une API écrite en TypeScript.", "tags": ["TypeScript", "API"], "url": "https://github.com/MAIMOUNA575/Task_api_projet_complet" },
+  { "title": "Gestion scolaire", "description": "Application de gestion d’école développée en JavaScript, améliorée au fil de plusieurs versions.", "tags": ["JavaScript"], "url": "https://github.com/MAIMOUNA575/Projet_School_management_complet" },
+  { "title": "Messagerie", "description": "Application web de messagerie, réalisée en HTML.", "tags": ["HTML"], "url": "https://github.com/MAIMOUNA575/Messagerie" },
+  { "title": "Modèle NestJS", "description": "Base de projet NestJS réutilisable, pour démarrer plus vite une nouvelle API.", "tags": ["TypeScript", "NestJS"], "url": "https://github.com/MAIMOUNA575/nestjs-template" },
+  { "title": "React et Tailwind CSS", "description": "Mise en pratique de React avec Tailwind CSS pour construire des interfaces.", "tags": ["TypeScript", "React", "Tailwind CSS"], "url": "https://github.com/MAIMOUNA575/react-tailwind" }
+]
