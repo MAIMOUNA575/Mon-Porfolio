@@ -54,7 +54,7 @@ export default function Contact({ contact }: { contact: ContactInfo }) {
             <input name="email" type="email" value={form.email} onChange={change} required className={field} />
           </label>
           <label className="block font-medium">Message
-            <textarea name="message" rows="4" value={form.message} onChange={change} required maxLength={2000} className={field} />
+            <textarea name="message" rows={4} value={form.message} onChange={change} required maxLength={2000} className={field} />
           </label>
           <button disabled={status === 'sending'} className="rounded-lg bg-accent px-6 py-3 font-semibold text-white hover:opacity-90 disabled:opacity-60 dark:bg-accent-soft dark:text-slate-950">
             {status === 'sending' ? 'Envoi…' : 'Envoyer'}
